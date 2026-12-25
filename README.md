@@ -24,10 +24,17 @@ Pour repartir de zéro, effacer les données du site dans le navigateur.
 
 ## Vérifier le code
 
+- `bun run check` : types, lint, tests et version de production, en une commande.
 - `bun run test` : tests des règles métier et des droits.
 - `bun run test:ui` : parcours complets dans un vrai navigateur. Google Chrome doit être installé ; vos données ne sont pas touchées.
 - `bun run build` : version de production dans `dist/`.
+- `bun run typecheck`, `bun run lint`, `bun run format` : types, règles de code, mise en forme.
 
-L'architecture, les bugs corrigés et les limites sont décrits dans [AUDIT.md](AUDIT.md).
+## Documentation
+
+- [docs/SPEC.md](docs/SPEC.md) : contexte, règles métier et modèles.
+- [docs/DESIGN.md](docs/DESIGN.md) : règles d'interface.
+- [CLAUDE.md](CLAUDE.md) : consignes pour travailler avec un agent IA.
+- [AUDIT.md](AUDIT.md) : bugs corrigés et limites.
 
 L'application n'a pas de serveur : ses mots de passe et ses rôles servent à la démonstration, pas à protéger de vraies données.

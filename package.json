@@ -1,21 +1,30 @@
 {
   "name": "mediatheque-des-tilleuls",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
     "test": "bun test",
-    "test:ui": "bun test ./tests/ui/parcours.uitest.js"
+    "test:ui": "bun test ./tests/ui/parcours.uitest.ts",
+    "check": "bun run typecheck && bun run lint && bun run test && bun run build"
   },
   "dependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/bun": "^1.4.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "7.1.2",
     "vite": "^8.4.0"
   }
 }
